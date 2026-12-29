@@ -1,0 +1,12 @@
+{
+  "name": "boss-favorites-assistant",
+  "version": "0.2.14",
+  "private": true,
+  "description": "本地浏览器收藏岗位投递助手",
+  "scripts": {
+    "test": "node scripts/run-tests.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
