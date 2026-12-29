@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "收藏投递助手 · 本地版",
   "description": "由你选择的 BOSS 收藏岗位、招呼语与简历截图，确认后逐项处理。",
-  "version": "0.2.14",
+  "version": "0.2.15",
   "action": {
     "default_title": "打开收藏投递助手"
   },
